@@ -1,0 +1,14 @@
+C:\Users\unifai\Desktop\Fibbonaci\Fibonacci01\Fibonacci01\Fibonacci01\bin\Debug\net8.0\Fibonacci01.exe
+C:\Users\unifai\Desktop\Fibbonaci\Fibonacci01\Fibonacci01\Fibonacci01\bin\Debug\net8.0\Fibonacci01.deps.json
+C:\Users\unifai\Desktop\Fibbonaci\Fibonacci01\Fibonacci01\Fibonacci01\bin\Debug\net8.0\Fibonacci01.runtimeconfig.json
+C:\Users\unifai\Desktop\Fibbonaci\Fibonacci01\Fibonacci01\Fibonacci01\bin\Debug\net8.0\Fibonacci01.dll
+C:\Users\unifai\Desktop\Fibbonaci\Fibonacci01\Fibonacci01\Fibonacci01\bin\Debug\net8.0\Fibonacci01.pdb
+C:\Users\unifai\Desktop\Fibbonaci\Fibonacci01\Fibonacci01\Fibonacci01\obj\Debug\net8.0\Fibonacci01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\unifai\Desktop\Fibbonaci\Fibonacci01\Fibonacci01\Fibonacci01\obj\Debug\net8.0\Fibonacci01.AssemblyInfoInputs.cache
+C:\Users\unifai\Desktop\Fibbonaci\Fibonacci01\Fibonacci01\Fibonacci01\obj\Debug\net8.0\Fibonacci01.AssemblyInfo.cs
+C:\Users\unifai\Desktop\Fibbonaci\Fibonacci01\Fibonacci01\Fibonacci01\obj\Debug\net8.0\Fibonacci01.csproj.CoreCompileInputs.cache
+C:\Users\unifai\Desktop\Fibbonaci\Fibonacci01\Fibonacci01\Fibonacci01\obj\Debug\net8.0\Fibonacci01.dll
+C:\Users\unifai\Desktop\Fibbonaci\Fibonacci01\Fibonacci01\Fibonacci01\obj\Debug\net8.0\refint\Fibonacci01.dll
+C:\Users\unifai\Desktop\Fibbonaci\Fibonacci01\Fibonacci01\Fibonacci01\obj\Debug\net8.0\Fibonacci01.pdb
+C:\Users\unifai\Desktop\Fibbonaci\Fibonacci01\Fibonacci01\Fibonacci01\obj\Debug\net8.0\Fibonacci01.genruntimeconfig.cache
+C:\Users\unifai\Desktop\Fibbonaci\Fibonacci01\Fibonacci01\Fibonacci01\obj\Debug\net8.0\ref\Fibonacci01.dll
